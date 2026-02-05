@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Waste Not Project
 About the Project
 
@@ -149,3 +150,7 @@ If error comes: run npm install again
 If database not connecting: check .env file
 
 If port busy: change port number in .env
+=======
+# Waste-Not-Diploma-Final-Year-Project-
+WasteNot is a mobile donation platform built with Flutter that helps users donate food, clothes, and books to NGOs. It allows NGOs to manage donations, track requests, and organize events, while users can monitor their contributions in real time. The app promotes sustainability and social impact through easy digital giving.
+>>>>>>> cd71a5dd1f12276ffc83d80cbd048bef0d853b9e
